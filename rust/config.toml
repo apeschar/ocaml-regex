@@ -1,3 +1,9 @@
 # OCaml runtime symbols are supplied by the process loading the binding.
 [target.'cfg(target_os = "macos")']
 rustflags = ["-C", "link-arg=-Wl,-undefined,dynamic_lookup"]
+
+# Lets offline builds take the pinned ocaml-rs from vendor/.
+[source."git+https://github.com/apeschar/ocaml-rs?rev=a02d1686b19d0a96d62fe0b6c4d36de3431ae6cc"]
+git = "https://github.com/apeschar/ocaml-rs"
+rev = "a02d1686b19d0a96d62fe0b6c4d36de3431ae6cc"
+replace-with = "vendored-sources"
