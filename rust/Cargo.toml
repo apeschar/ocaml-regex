@@ -9,9 +9,9 @@ license = "MIT"
 crate-type = ["staticlib", "cdylib"]
 
 [dependencies]
-# https://github.com/zshipko/ocaml-rs/pull/172: 1.3.0 reads the environment on
+# https://github.com/zshipko/ocaml-rs/pull/174: 1.3.0 reads the environment on
 # every call.
-ocaml = { git = "https://github.com/apeschar/ocaml-rs", rev = "a02d1686b19d0a96d62fe0b6c4d36de3431ae6cc", features = ["no-caml-startup"] }
+ocaml = { git = "https://github.com/apeschar/ocaml-rs", rev = "0abcf62899a4fed40391e3b09f59b571feb00504", features = ["no-caml-startup"] }
 regex = "1.12"
 regex-automata = "0.4"
 
