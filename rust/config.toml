@@ -3,7 +3,7 @@
 rustflags = ["-C", "link-arg=-Wl,-undefined,dynamic_lookup"]
 
 # Lets offline builds take the pinned ocaml-rs from vendor/.
-[source."git+https://github.com/apeschar/ocaml-rs?rev=a02d1686b19d0a96d62fe0b6c4d36de3431ae6cc"]
+[source."git+https://github.com/apeschar/ocaml-rs?rev=0abcf62899a4fed40391e3b09f59b571feb00504"]
 git = "https://github.com/apeschar/ocaml-rs"
-rev = "a02d1686b19d0a96d62fe0b6c4d36de3431ae6cc"
+rev = "0abcf62899a4fed40391e3b09f59b571feb00504"
 replace-with = "vendored-sources"

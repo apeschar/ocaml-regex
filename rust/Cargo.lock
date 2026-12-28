@@ -42,7 +42,7 @@ checksum = "cf8baf1c55e62ffcace7a9f06f4bd9cd3f0c4beb022d3b367256b91b87513d98"
 [[package]]
 name = "ocaml"
 version = "1.3.0"
-source = "git+https://github.com/apeschar/ocaml-rs?rev=a02d1686b19d0a96d62fe0b6c4d36de3431ae6cc#a02d1686b19d0a96d62fe0b6c4d36de3431ae6cc"
+source = "git+https://github.com/apeschar/ocaml-rs?rev=0abcf62899a4fed40391e3b09f59b571feb00504#0abcf62899a4fed40391e3b09f59b571feb00504"
 dependencies = [
  "ocaml-boxroot-sys",
  "ocaml-derive",
@@ -61,7 +61,7 @@ dependencies = [
 [[package]]
 name = "ocaml-derive"
 version = "1.0.0"
-source = "git+https://github.com/apeschar/ocaml-rs?rev=a02d1686b19d0a96d62fe0b6c4d36de3431ae6cc#a02d1686b19d0a96d62fe0b6c4d36de3431ae6cc"
+source = "git+https://github.com/apeschar/ocaml-rs?rev=0abcf62899a4fed40391e3b09f59b571feb00504#0abcf62899a4fed40391e3b09f59b571feb00504"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -71,7 +71,7 @@ dependencies = [
 [[package]]
 name = "ocaml-sys"
 version = "0.26.0"
-source = "git+https://github.com/apeschar/ocaml-rs?rev=a02d1686b19d0a96d62fe0b6c4d36de3431ae6cc#a02d1686b19d0a96d62fe0b6c4d36de3431ae6cc"
+source = "git+https://github.com/apeschar/ocaml-rs?rev=0abcf62899a4fed40391e3b09f59b571feb00504#0abcf62899a4fed40391e3b09f59b571feb00504"
 dependencies = [
  "cc",
  "cty",
